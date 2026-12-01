@@ -18,6 +18,14 @@
             "ram",
             "cputemp",
             "gputemp"
+          ],
+          "homeTiles": [
+            "cpu",
+            "ram",
+            "net",
+            "io",
+            "disk",
+            "gpu"
           ]
         }
       ],
