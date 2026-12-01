@@ -78,9 +78,6 @@
           "appAliases": "steam_app_3321460=CrimsonDesert, steam_app_4115450=Phantom Blade 0, steam_app_1601570=The Alters",
           "iconOnly": false,
           "id": "agx.screen-time"
-        },
-        {
-          "id": "ranger.tempmon"
         }
       ],
       "right": [
@@ -108,6 +105,9 @@
           ],
           "id": "omarchy.elsewhen",
           "offsetMode": "home"
+        },
+        {
+          "id": "ranger.tempmon"
         },
         {
           "hidden": [],
