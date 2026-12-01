@@ -13,12 +13,6 @@
         },
         {
           "id": "io.github.diegopluna.argus",
-          "show": [
-            "cpu",
-            "ram",
-            "cputemp",
-            "gputemp"
-          ],
           "homeTiles": [
             "cpu",
             "ram",
@@ -27,7 +21,14 @@
             "disk",
             "gpu"
           ],
-          "aggregateNet": false
+          "aggregateNet": false,
+          "show": [
+            "cpu",
+            "ram",
+            "cputemp",
+            "gputemp",
+            "net"
+          ]
         }
       ],
       "centerBegin": [
