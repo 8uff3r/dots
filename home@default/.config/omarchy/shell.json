@@ -177,8 +177,7 @@
   ],
   "disabledPlugins": [
     "omarchy.osd",
-    "omarchy.lock",
-    "omarchy.local-models"
+    "omarchy.lock"
   ],
   "dock": {
     "pinned": [
@@ -200,6 +199,9 @@
     "screensaver": 150
   },
   "plugins": [
+    {
+      "id": "omarchy.local-models"
+    },
     {
       "id": "shell.settings"
     },
