@@ -10,25 +10,6 @@
           "id": "omarchy.clock",
           "lifeExpectancy": 60,
           "verticalFormat": "HH\n—\nmm"
-        },
-        {
-          "id": "io.github.diegopluna.argus",
-          "homeTiles": [
-            "cpu",
-            "ram",
-            "net",
-            "io",
-            "disk",
-            "gpu"
-          ],
-          "aggregateNet": false,
-          "show": [
-            "cpu",
-            "ram",
-            "cputemp",
-            "gputemp",
-            "net"
-          ]
         }
       ],
       "centerBegin": [
