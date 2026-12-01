@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -119,6 +119,9 @@
           ]
         },
         {
+          "id": "omarchy.agents"
+        },
+        {
           "id": "stappmus.activity-monitor",
           "openExpanded": true
         },
@@ -163,9 +166,6 @@
         },
         {
           "id": "skvggor.omavault"
-        },
-        {
-          "id": "omarchy.agents"
         }
       ]
     },
