@@ -180,7 +180,6 @@
     "omarchy.lock"
   ],
   "dock": {
-    "autohide": false,
     "pinned": [
       "brave-origin",
       "steam",
@@ -192,7 +191,8 @@
       "YouTube",
       "org.kde.dolphin",
       "folio"
-    ]
+    ],
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,
