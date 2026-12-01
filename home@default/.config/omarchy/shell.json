@@ -12,7 +12,13 @@
           "verticalFormat": "HH\n—\nmm"
         },
         {
-          "id": "io.github.diegopluna.argus"
+          "id": "io.github.diegopluna.argus",
+          "show": [
+            "cpu",
+            "ram",
+            "cputemp",
+            "gputemp"
+          ]
         }
       ],
       "centerBegin": [
