@@ -26,7 +26,8 @@
             "io",
             "disk",
             "gpu"
-          ]
+          ],
+          "aggregateNet": false
         }
       ],
       "centerBegin": [
