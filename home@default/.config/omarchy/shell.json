@@ -177,7 +177,8 @@
   ],
   "disabledPlugins": [
     "omarchy.osd",
-    "omarchy.lock"
+    "omarchy.lock",
+    "omarchy.local-models"
   ],
   "dock": {
     "pinned": [
