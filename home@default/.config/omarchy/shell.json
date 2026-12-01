@@ -181,10 +181,10 @@
   ],
   "dock": {
     "pinned": [
-      "brave-origin",
+      "omarchy-browser",
+      "omarchy-terminal",
       "steam",
       "io.github.tsouth89.Omakade",
-      "foot",
       "omacalc",
       "omawrite",
       "X",
@@ -192,7 +192,7 @@
       "org.kde.dolphin",
       "folio"
     ],
-    "visibility": "hidden"
+    "visibility": "first-app"
   },
   "idle": {
     "lock": 300,
