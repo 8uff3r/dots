@@ -7,5 +7,9 @@
     "class": "steam_app_.*",
     "layer": "games"
   },
+  {
+    "class": "steam_proton.*",
+    "layer": "games"
+  },
   { "class": "*", "title": "*", "layer": "base" }
 ]
