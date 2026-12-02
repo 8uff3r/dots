@@ -180,6 +180,7 @@
     "omarchy.lock"
   ],
   "dock": {
+    "background": "glassy",
     "pinned": [
       "omarchy-browser",
       "omarchy-terminal",
