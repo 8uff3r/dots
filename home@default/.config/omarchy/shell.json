@@ -119,9 +119,6 @@
           ]
         },
         {
-          "id": "io.github.t3lluz.sonus"
-        },
-        {
           "id": "omarchy.agents"
         },
         {
@@ -143,6 +140,9 @@
         },
         {
           "id": "ssupt.bluetooth-audio"
+        },
+        {
+          "id": "io.github.t3lluz.sonus"
         },
         {
           "id": "omarchy.mv7plus"
