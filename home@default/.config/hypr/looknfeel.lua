@@ -1,19 +1,14 @@
 -- Change the default Omarchy look'n'feel.
 
-local function theme_color(key, fallback)
-  local pipe = io.popen("omarchy-theme-color " .. key .. " 2>/dev/null")
-  if not pipe then return fallback end
-  local value = pipe:read("*l")
-  pipe:close()
-  if not value or value == "" then return fallback end
-  return value
-end
-local bar_bg = theme_color("background", "#1e1e2e")
+local utils = require("utils")
+
+local bar_bg = utils.theme_color("background", "#1e1e2e")
 -- local bar_fg = theme_color("foreground", "#cdd6f4")
 local theme_inactive_border = hl.get_config("general.col.inactive_border")
-local theme_active_border = hl.get_config("general.col.active_border.colors")
-local active_border =  { colors = { "#ffffff00",theme_active_border,theme_active_border,theme_active_border }, angle = 90 }
-hl.notification.create({text="hi",timeout=3000})
+local theme_active_border = hl.get_config("general.col.active_border")["colors"][1]
+local active_border =  { colors = { "rgba(ffffff00)",theme_active_border,theme_active_border,theme_active_border }, angle = 90 }
+local b = utils.dump(theme_active_border,2)
+hl.notification.create({text=b,timeout=3000})
 hl.config({
     general = {
         gaps_in = 3,
@@ -22,6 +17,7 @@ hl.config({
         border_size = 2,
 
         col = {
+            active_border         = active_border,
             nogroup_border        = hl.get_config("general.col.inactive_border"),
             nogroup_border_active = hl.get_config("general.col.active_border"),
         },
