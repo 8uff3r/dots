@@ -1,6 +1,5 @@
 -- Change the default Omarchy look'n'feel.
 
-local active_border_color = {{ hypr_gradient hyprland_active_border accent }};
 hl.config({
     general = {
         gaps_in = 3,
