@@ -4,11 +4,6 @@ local utils = require("utils")
 
 local bar_bg = utils.theme_color("background", "#1e1e2e")
 -- local bar_fg = theme_color("foreground", "#cdd6f4")
-local theme_inactive_border = hl.get_config("general.col.inactive_border")
-local theme_active_border = hl.get_config("general.col.active_border")["colors"][1]
-local active_border =  { colors = { "rgba(ffffff00)",theme_active_border,theme_active_border,theme_active_border }, angle = 90 }
-local b = utils.dump(theme_active_border,2)
-hl.notification.create({text=b,timeout=3000})
 hl.config({
     general = {
         gaps_in = 3,
@@ -17,7 +12,6 @@ hl.config({
         border_size = 2,
 
         col = {
-            active_border         = active_border,
             nogroup_border        = hl.get_config("general.col.inactive_border"),
             nogroup_border_active = hl.get_config("general.col.active_border"),
         },
@@ -36,6 +30,7 @@ hl.config({
         groupbar = {
             font_weight_active = "normal",
             font_weight_inactive = "normal",
+            font_size = 11,
             col = {
                 active = bar_bg,
                 -- inactive = bar_fg,
