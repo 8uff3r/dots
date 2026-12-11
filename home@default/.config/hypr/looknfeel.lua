@@ -12,7 +12,8 @@ local bar_bg = theme_color("background", "#1e1e2e")
 -- local bar_fg = theme_color("foreground", "#cdd6f4")
 local theme_inactive_border = hl.get_config("general.col.inactive_border")
 local theme_active_border = hl.get_config("general.col.active_border")
-local active =  { colors = { "#00ff00", "#ff00ff" }, angle = 90 }
+local active_border =  { colors = { "#ffffff00",theme_active_border,theme_active_border,theme_active_border }, angle = 90 }
+hl.notification.create({text="hi",timeout=3000})
 hl.config({
     general = {
         gaps_in = 3,
