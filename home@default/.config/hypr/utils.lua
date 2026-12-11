@@ -1,5 +1,5 @@
-local M = {}
- M.dump= function(value, indent, seen)
+local M = {};
+M.dump= function(value, indent, seen)
   indent = indent or 0
   seen = seen or {}
 
