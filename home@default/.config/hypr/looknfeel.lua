@@ -10,6 +10,9 @@ local function theme_color(key, fallback)
 end
 local bar_bg = theme_color("background", "#1e1e2e")
 -- local bar_fg = theme_color("foreground", "#cdd6f4")
+local theme_inactive_border = hl.get_config("general.col.inactive_border")
+local theme_active_border = hl.get_config("general.col.active_border")
+local active =  { colors = { "#00ff00", "#ff00ff" }, angle = 90 }
 hl.config({
     general = {
         gaps_in = 3,
@@ -34,6 +37,8 @@ hl.config({
     group = {
         auto_group = true,
         groupbar = {
+            font_weight_active = "normal",
+            font_weight_inactive = "normal",
             col = {
                 active = bar_bg,
                 -- inactive = bar_fg,
