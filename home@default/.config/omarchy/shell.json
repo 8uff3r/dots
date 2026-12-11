@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -222,24 +222,24 @@
       "id": "omakdeconnect"
     },
     {
-      "id": "omamail",
-      "refreshIntervalSec": 120,
-      "maxMessages": 50,
-      "heavyMessageRendering": "Show plain text first",
-      "contentDirection": "Auto",
+      "aiAgent": "System default",
+      "aiModel": "",
       "appearance": "System",
-      "defaultQuery": "in:inbox",
-      "notifyNewMail": "On",
-      "oauthPort": 9481,
-      "undoSendSeconds": 10,
-      "unifiedCalendarView": false,
       "calendarRemindersEnabled": true,
       "calendarSnoozeMinutes": 5,
+      "contentDirection": "Auto",
+      "defaultQuery": "in:inbox",
+      "heavyMessageRendering": "Show plain text first",
+      "id": "omamail",
+      "maxMessages": 50,
+      "notifyNewMail": "On",
+      "oauthPort": 9481,
+      "refreshIntervalSec": 120,
       "showBarIcon": true,
-      "unifiedMailboxes": false,
       "suggestEvents": false,
-      "aiAgent": "System default",
-      "aiModel": ""
+      "undoSendSeconds": 10,
+      "unifiedCalendarView": false,
+      "unifiedMailboxes": false
     },
     {
       "id": "io.github.jondkinney.omapop"
