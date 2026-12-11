@@ -105,6 +105,7 @@
   "exclude": [],
   "recipients": [],
   "permissions": {
+    "config/config.toml": 384,
     "home/.config": 448,
     "home/.config/systemd/user": 448,
     "home/.config/zed/settings.json": 384,
