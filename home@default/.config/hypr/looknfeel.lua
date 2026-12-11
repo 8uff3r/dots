@@ -1,6 +1,6 @@
 -- Change the default Omarchy look'n'feel.
 
-o.config({
+hl.config({
     general = {
         gaps_in = 3,
         gaps_out = 3,
