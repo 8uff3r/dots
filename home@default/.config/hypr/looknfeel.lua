@@ -9,7 +9,7 @@ local function theme_color(key, fallback)
   return value
 end
 local bar_bg = theme_color("background", "#1e1e2e")
-local bar_fg = theme_color("foreground", "#cdd6f4")
+-- local bar_fg = theme_color("foreground", "#cdd6f4")
 hl.config({
     general = {
         gaps_in = 3,
