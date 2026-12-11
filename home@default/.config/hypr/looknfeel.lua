@@ -1,5 +1,15 @@
 -- Change the default Omarchy look'n'feel.
 
+local function theme_color(key, fallback)
+  local pipe = io.popen("omarchy-theme-color " .. key .. " 2>/dev/null")
+  if not pipe then return fallback end
+  local value = pipe:read("*l")
+  pipe:close()
+  if not value or value == "" then return fallback end
+  return value
+end
+local bar_bg = theme_color("background", "#1e1e2e")
+local bar_fg = theme_color("foreground", "#cdd6f4")
 hl.config({
     general = {
         gaps_in = 3,
@@ -25,13 +35,15 @@ hl.config({
         auto_group = true,
         groupbar = {
             col = {
-                active = hl.get_config("group.col.border_active"),
+                active = bar_bg,
+                -- inactive = bar_fg,
+                -- active = hl.get_config("group.col.border_active"),
                 inactive = hl.get_config("group.col.border_inactive"),
             },
             indicator_gap = 0,
-            height = 16,
+            height = 22,
             gaps_in = 5,
-            gaps_out = 0,
+            gaps_out = 2,
             keep_upper_gap = false,
             round_only_edges = true,
             gradient_rounding = 0,
