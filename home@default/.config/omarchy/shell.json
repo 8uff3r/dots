@@ -179,7 +179,6 @@
     "hello-lock"
   ],
   "disabledPlugins": [
-    "omarchy.osd",
     "omarchy.lock"
   ],
   "dock": {
@@ -299,6 +298,9 @@
     },
     {
       "id": "io.github.nobledoodle.omascayl"
+    },
+    {
+      "id": "io.voxtype.settings"
     }
   ],
   "version": 1
