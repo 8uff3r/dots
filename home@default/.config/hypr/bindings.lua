@@ -296,12 +296,12 @@ local binds = {
     {
         "F9",
         "Start dictation (push-to-talk)",
-        "voxtype record start",
+        "~/scripts/bt-input.sh --input-on && voxtype record start",
     },
     {
         "F9",
         "Stop dictation (push-to-talk)",
-        "voxtype record stop",
+        "voxtype record stop; ~/scripts/bt-input.sh --input-off",
         { release = true }
     },
     {
