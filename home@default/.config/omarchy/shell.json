@@ -79,9 +79,6 @@
       "centerEnd": [
         {
           "id": "tomv.network-rate"
-        },
-        {
-          "id": "omarchy.media"
         }
       ],
       "left": [
@@ -106,6 +103,9 @@
           "appAliases": "steam_app_3321460=CrimsonDesert, steam_app_4115450=Phantom Blade 0, steam_app_1601570=The Alters",
           "iconOnly": false,
           "id": "agx.screen-time"
+        },
+        {
+          "id": "omarchy.media"
         }
       ],
       "right": [
