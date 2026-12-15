@@ -122,6 +122,9 @@
           ]
         },
         {
+          "id": "io.github.rr-codebase.utter"
+        },
+        {
           "id": "omarchy.agents"
         },
         {
