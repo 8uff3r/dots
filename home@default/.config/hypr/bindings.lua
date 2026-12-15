@@ -289,6 +289,11 @@ local binds = {
         "voxtype record toggle",
     },
     {
+        "F10",
+        "Toggle between on/off headphone input",
+        "~/scripts/bt-input.sh --toggle",
+    },
+    {
         "F9",
         "Start dictation (push-to-talk)",
         "voxtype record start",
