@@ -289,7 +289,7 @@ local binds = {
         "voxtype record toggle",
     },
     {
-        "F10",
+        "ALT+F1",
         "Toggle between on/off headphone input",
         "~/scripts/bt-input.sh --toggle",
     },
