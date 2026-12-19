@@ -5,6 +5,7 @@ bun = "latest"
 mr-boxington = "latest"
 node = "26.13.1"
 uv = "latest"
+watchexec = "latest"
 
 [dotfiles]
 "~/.config/alacritty" = { mode = "track" }
