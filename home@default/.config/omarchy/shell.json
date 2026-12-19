@@ -76,11 +76,7 @@
           "id": "omarchy.system-update"
         }
       ],
-      "centerEnd": [
-        {
-          "id": "tomv.network-rate"
-        }
-      ],
+      "centerEnd": [],
       "left": [
         {
           "id": "reidenxerx.keyboard-layout-per-app"
