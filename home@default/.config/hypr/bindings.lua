@@ -44,6 +44,13 @@ local into_or_out_of_group = function(dir)
 	end
 end
 
+local mouse_names = {
+	"yichip-wireless-device",
+	"yichip-wireless-device-consumer-control",
+	"2.4g-wireless-optical-mouse-",
+	"2.4g-wireless-optical-mouse--consumer-control",
+}
+
 ---@type { [1]: string, [2]: string, [3]: table|function|HL.Dispatcher|string, [4]: HL.BindOptions?}[]
 local binds = {
 	{
@@ -153,10 +160,7 @@ local binds = {
 		{
 			device = {
 				inclusive = true,
-				list = {
-					"yichip-wireless-device",
-					"yichip-wireless-device-consumer-control",
-				},
+				list = mouse_names,
 			},
 		},
 	},
@@ -167,10 +171,7 @@ local binds = {
 		{
 			device = {
 				inclusive = false,
-				list = {
-					"yichip-wireless-device",
-					"yichip-wireless-device-consumer-control",
-				},
+				list = mouse_names,
 			},
 		},
 	},
