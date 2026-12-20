@@ -88,6 +88,9 @@
           "id": "omarchy.menu"
         },
         {
+          "id": "omarchy.workspaces"
+        },
+        {
           "allowUnverifiedUpdates": true,
           "id": "io.github.juancasanueva.plugin-manager",
           "tiledExpandedPanel": true
