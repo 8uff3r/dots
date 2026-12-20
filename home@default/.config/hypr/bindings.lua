@@ -143,7 +143,16 @@ local binds = {
     { mainMod .. " + P",      "Toggle pin window",        hl.dsp.window.pin() },
     { mainMod .. " + C",      "Close focused window",     hl.dsp.window.close() },
     { mainMod .. " + F",      "Toggle full screen",       hl.dsp.window.fullscreen({ mode = "fullscreen" }) },
-    -- { mainMod .. " + D",      "Toggle maximized",         hl.dsp.window.fullscreen({ mode = "maximized" }) },
+    { mainMod .. " + D",      "Toggle maximized",         hl.dsp.window.fullscreen({ mode = "maximized" }),
+    {
+      device = {
+        inclusive = false,
+        list = {
+          "yichip-wireless-device",
+          "yichip-wireless-device-consumer-control",
+        },
+      },
+  } },
 
     -- APPS
     { mainMod .. " + E",      "Launch File Manager",      hl.dsp.exec_cmd(v.fileManager) },
@@ -357,3 +366,13 @@ o.bind("SUPER + ALT + SHIFT + F", "File manager (cwd)",
 o.bind("F8", "Voice command (push-to-talk)", "~/scripts/bt-input.sh --input-on && /home/rylan/.config/omarchy/plugins/io.github.rr-codebase.utter/bin/utter ptt start")
 o.bind("F8", "Voice command (release)", "/home/rylan/.config/omarchy/plugins/io.github.rr-codebase.utter/bin/utter ptt stop; ~/scripts/bt-input.sh --input-off", { release = true })
 -- <<< utter (managed) <<<
+--
+o.bind("SUPER + D", "Mouse extra button", hl.dsp.focus({ workspace = 1 }), {
+    device = {
+        inclusive = true,
+        list = {
+            "yichip-wireless-device",
+            "yichip-wireless-device-consumer-control",
+        },
+    },
+})
