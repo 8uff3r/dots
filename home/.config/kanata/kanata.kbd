@@ -8,6 +8,10 @@
 (defcfg
   process-unmapped-keys yes
   concurrent-tap-hold yes
+  linux-dev-names-exclude (
+    "YICHIP Wireless Device"
+    "YICHIP Wireless Device Consumer Control"
+  )
 )
 (defvar
   tap-time 200
