@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -86,9 +86,6 @@
         },
         {
           "id": "omarchy.menu"
-        },
-        {
-          "id": "omarchy.workspaces"
         },
         {
           "allowUnverifiedUpdates": true,
