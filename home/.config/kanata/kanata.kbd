@@ -11,6 +11,8 @@
   linux-dev-names-exclude (
     "YICHIP Wireless Device"
     "YICHIP Wireless Device Consumer Control"
+    "2.4G Wireless Optical Mouse "
+    "2.4G Wireless Optical Mouse  Consumer Control"
   )
 )
 (defvar
