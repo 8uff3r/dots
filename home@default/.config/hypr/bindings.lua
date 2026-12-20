@@ -143,7 +143,7 @@ local binds = {
     { mainMod .. " + P",      "Toggle pin window",        hl.dsp.window.pin() },
     { mainMod .. " + C",      "Close focused window",     hl.dsp.window.close() },
     { mainMod .. " + F",      "Toggle full screen",       hl.dsp.window.fullscreen({ mode = "fullscreen" }) },
-    { mainMod .. " + D",      "Toggle maximized",         hl.dsp.window.fullscreen({ mode = "maximized" }) },
+    -- { mainMod .. " + D",      "Toggle maximized",         hl.dsp.window.fullscreen({ mode = "maximized" }) },
 
     -- APPS
     { mainMod .. " + E",      "Launch File Manager",      hl.dsp.exec_cmd(v.fileManager) },
