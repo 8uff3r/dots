@@ -91,6 +91,9 @@
           "id": "omarchy.workspaces"
         },
         {
+          "id": "io.github.parkerrdev.plugins"
+        },
+        {
           "allowUnverifiedUpdates": true,
           "id": "io.github.juancasanueva.plugin-manager",
           "tiledExpandedPanel": true
