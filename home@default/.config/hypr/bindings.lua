@@ -219,15 +219,15 @@ local binds = {
 		{ locked = true, repeating = true },
 	},
 	{
-		"XF86MonBrightnessUp",
+		"CTRL + F12",
 		"Increase brightness (+5%)",
-		hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"),
+		hl.dsp.exec_cmd("sh -c 'ddcutil --bus 12 setvcp 10 + 5 || ddcutil --bus 12 setvcp 10 + 5'"),
 		{ locked = true, repeating = true },
 	},
 	{
-		"XF86MonBrightnessDown",
+		"CTRL + F11",
 		"Decrease brightness (-5%)",
-		hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"),
+		hl.dsp.exec_cmd("sh -c 'ddcutil --bus 12 setvcp 10 - 5 || ddcutil --bus 12 setvcp 10 - 5'"),
 		{ locked = true, repeating = true },
 	},
 	{
