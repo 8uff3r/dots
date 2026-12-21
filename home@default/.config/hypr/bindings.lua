@@ -221,14 +221,14 @@ local binds = {
 	{
 		"CTRL + F12",
 		"Increase brightness (+5%)",
-		hl.dsp.exec_cmd("sh -c 'ddcutil --bus 12 setvcp 10 + 5 || ddcutil --bus 12 setvcp 10 + 5'"),
-		{ locked = true, repeating = true },
+		hl.dsp.exec_cmd("sh -c 'ddcutil --bus 12 setvcp 10 + 10 || ddcutil --bus 12 setvcp 10 + 10'"),
+		{ locked = true, repeating = false },
 	},
 	{
 		"CTRL + F11",
 		"Decrease brightness (-5%)",
-		hl.dsp.exec_cmd("sh -c 'ddcutil --bus 12 setvcp 10 - 5 || ddcutil --bus 12 setvcp 10 - 5'"),
-		{ locked = true, repeating = true },
+		hl.dsp.exec_cmd("sh -c 'ddcutil --bus 12 setvcp 10 - 10 || ddcutil --bus 12 setvcp 10 - 10'"),
+		{ locked = true, repeating = false },
 	},
 	{
 		"XF86AudioNext",
