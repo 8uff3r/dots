@@ -1,6 +1,7 @@
 [tools]
 bun = "latest"
 "github:bendlang/bend" = "2.0.16"
+"github:can1357/oh-my-pi" = "latest"
 "github:dmtrKovalenko/bashka" = "latest"
 mr-boxington = "latest"
 node = "26.13.1"
