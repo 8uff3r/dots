@@ -5,6 +5,7 @@ bun = "latest"
 "github:dmtrKovalenko/bashka" = "latest"
 mr-boxington = "latest"
 node = "26.13.1"
+"npm:@nanocollective/nanocoder" = "latest"
 uv = "latest"
 watchexec = "latest"
 
