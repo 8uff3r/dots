@@ -110,6 +110,7 @@
     "home/.config/systemd/user": 448,
     "home/.config/zed/settings.json": 384,
     "home@default/.config/hypr/bindings.lua": 384,
+    "home@default/.config/hypr/bindings.lua.bak.1798159289": 384,
     "home@default/.config/hypr/hyprland.lua": 384,
     "home@default/.config/omarchy/shell.json": 384
   }
