@@ -406,7 +406,14 @@ o.bind(
 	{ release = true }
 )
 -- <<< utter (managed) <<<
---
+
+-- Desktrl breakout: force-stop the running task, clear the overlay and release control.
+o.bind(
+	"SUPER + SHIFT + Escape",
+	"Desktrl: emergency stop",
+	hl.dsp.exec_cmd("desktrl stop-now")
+)
+
 o.bind("SUPER + D", "Mouse extra button", hl.dsp.focus({ workspace = 1 }), {
 	device = {
 		inclusive = true,
