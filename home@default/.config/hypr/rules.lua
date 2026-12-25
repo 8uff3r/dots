@@ -420,3 +420,15 @@ o.bind("ALT + SHIFT + TAB", "Reveal active window on top", hl.dsp.window.bring_t
 o.bind("SUPER + grave", "Toggle scratchpad", hl.dsp.workspace.toggle_special("scratchpad"))
 o.bind("SUPER + SHIFT + grave", "Move window to scratchpad",
     hl.dsp.window.move({ workspace = "special:scratchpad", follow = false }))
+
+-- Desktrl settings/diagnostics panel: borderless, decoration-free floating sheet.
+hl.window_rule({
+    match = { class = "^(dev\\.desktrl\\.app)$" },
+    float = true,
+    center = true,
+    decorate = false,
+    border_size = 0,
+    rounding = 0,
+    no_shadow = true,
+    no_blur = true,
+})
