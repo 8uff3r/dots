@@ -414,6 +414,13 @@ o.bind(
 	hl.dsp.exec_cmd("desktrl stop-now")
 )
 
+-- Desktrl: reveal the floating HUD and start listening.
+o.bind(
+	"CTRL + Space",
+	"Desktrl: show HUD & listen",
+	hl.dsp.exec_cmd("desktrl listen")
+)
+
 o.bind("SUPER + D", "Mouse extra button", hl.dsp.focus({ workspace = 1 }), {
 	device = {
 		inclusive = true,
