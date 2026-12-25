@@ -102,6 +102,9 @@
         },
         {
           "id": "ranger.tempmon"
+        },
+        {
+          "id": "tomv.network-rate"
         }
       ],
       "right": [
