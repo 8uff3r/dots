@@ -98,13 +98,14 @@
       ],
       "right": [
         {
-          "hidden": [],
           "id": "omarchy.tray",
           "pinned": [
             "steam",
             "FlClash",
-            "tray-icon tray app prism-tray"
-          ]
+            "tray-icon tray app prism-tray",
+            "deskblood"
+          ],
+          "hidden": []
         },
         {
           "id": "io.github.rr-codebase.utter"
