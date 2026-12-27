@@ -348,6 +348,17 @@ local binds = {
 		"Stage",
 		"omarchy-shell shell toggle zzwong.stage",
 	},
+  {
+    "ALT + SPACE",
+    "Deskblood: toggle voice",
+    "~/scripts/bt-input.sh --input-on && /home/rylan/Projects/blood/deskblood/bin/deskblood toggle-voice"
+  },
+  {
+    "ALT + SPACE",
+    "Deskblood: toggle voice",
+    "/home/rylan/Projects/blood/deskblood/bin/deskblood toggle-voice; ~/scripts/bt-input.sh --input-off",
+    { release = true }
+  }
 }
 
 for _, value in ipairs(binds) do
@@ -371,12 +382,6 @@ end
 -- Press once to pick the area, again to stop early.
 o.bind("SUPER + SHIFT + PRINT", "Rolling screenshot", "omarchy-shell io.github.erikburdett.rollingshot capture")
 
--- Replace ALT+SPACE (was: Spotlight `omarchy-shell shell toggle io.github.maajix.spotlight '{}'`) with Deskblood voice.
-o.rebind(
-	"ALT + SPACE",
-	"Deskblood: toggle voice",
-	hl.dsp.exec_cmd("/home/rylan/Projects/blood/deskblood/bin/deskblood toggle-voice")
-)
 -- file-manager keybindings
 hl.unbind("SUPER + SHIFT + F")
 hl.unbind("SUPER + ALT + SHIFT + F")
