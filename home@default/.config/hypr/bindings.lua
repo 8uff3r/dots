@@ -371,9 +371,12 @@ end
 -- Press once to pick the area, again to stop early.
 o.bind("SUPER + SHIFT + PRINT", "Rolling screenshot", "omarchy-shell io.github.erikburdett.rollingshot capture")
 
--- >>> spotlight setup tour (managed; rerun via "Run Setup Tour") >>>
-o.bind("ALT + SPACE", "Spotlight", "omarchy-shell shell toggle io.github.maajix.spotlight '{}'")
--- <<< spotlight setup tour <<<
+-- Replace ALT+SPACE (was: Spotlight `omarchy-shell shell toggle io.github.maajix.spotlight '{}'`) with Deskblood voice.
+o.rebind(
+	"ALT + SPACE",
+	"Deskblood: toggle voice",
+	hl.dsp.exec_cmd("/home/rylan/Projects/blood/deskblood/bin/deskblood toggle-voice")
+)
 -- file-manager keybindings
 hl.unbind("SUPER + SHIFT + F")
 hl.unbind("SUPER + ALT + SHIFT + F")
