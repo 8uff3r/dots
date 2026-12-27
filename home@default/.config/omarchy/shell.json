@@ -76,7 +76,11 @@
           "id": "omarchy.system-update"
         }
       ],
-      "centerEnd": [],
+      "centerEnd": [
+        {
+          "id": "ranger.tempmon"
+        }
+      ],
       "left": [
         {
           "id": "reidenxerx.keyboard-layout-per-app"
@@ -99,9 +103,6 @@
           "appAliases": "steam_app_3321460=CrimsonDesert, steam_app_4115450=Phantom Blade 0, steam_app_1601570=The Alters",
           "iconOnly": false,
           "id": "agx.screen-time"
-        },
-        {
-          "id": "ranger.tempmon"
         },
         {
           "id": "tomv.network-rate"
