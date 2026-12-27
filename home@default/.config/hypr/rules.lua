@@ -423,7 +423,7 @@ o.bind("SUPER + SHIFT + grave", "Move window to scratchpad",
 
 -- Desktrl settings/diagnostics panel: borderless, decoration-free floating sheet.
 hl.window_rule({
-    match = { class = "^(dev\\.desktrl\\.app)$" },
+    match = { class = "^(dev\\.desktrl\\.app|dev.deskblood.overlay)$" },
     float = true,
     center = true,
     decorate = false,
