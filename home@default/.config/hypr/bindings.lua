@@ -351,13 +351,7 @@ local binds = {
   {
     "ALT + SPACE",
     "Deskblood: toggle voice",
-    "~/scripts/bt-input.sh --input-on && /home/rylan/Projects/blood/deskblood/bin/deskblood toggle-voice"
-  },
-  {
-    "ALT + SPACE",
-    "Deskblood: toggle voice",
-    "/home/rylan/Projects/blood/deskblood/bin/deskblood toggle-voice; ~/scripts/bt-input.sh --input-off",
-    { release = true }
+    "~/scripts/bt-input.sh --toggle && /home/rylan/Projects/blood/deskblood/bin/deskblood toggle-voice"
   }
 }
 
