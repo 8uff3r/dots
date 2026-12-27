@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -9,7 +9,7 @@
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
           "lifeExpectancy": 60,
-          "verticalFormat": "HH\n—\nmm"
+          "verticalFormat": "HH\n\u2014\nmm"
         }
       ],
       "centerBegin": [
@@ -67,10 +67,6 @@
           ],
           "id": "omarchy.elsewhen",
           "offsetMode": "home"
-        },
-        {
-          "id": "esegnorelli.omacapy",
-          "panelSide": "center"
         },
         {
           "id": "omarchy.system-update"
@@ -132,9 +128,6 @@
           "id": "wian47.removable-drives"
         },
         {
-          "id": "omaconnect"
-        },
-        {
           "displayStyle": "List",
           "id": "hl.peripheral_battery"
         },
@@ -161,6 +154,9 @@
         },
         {
           "id": "flux"
+        },
+        {
+          "id": "hancore.shibumi.control-center"
         }
       ],
       "tray": [
@@ -304,6 +300,26 @@
     },
     {
       "id": "io.voxtype.settings"
+    },
+    {
+      "id": "hancore.shibumi.state",
+      "shibumi": {
+        "identityVersion": 3,
+        "version": 1
+      },
+      "shibumiStateSchemaVersion": 1
+    },
+    {
+      "id": "hancore.shibumi.reactor"
+    },
+    {
+      "id": "hancore.shibumi.telemetry"
+    },
+    {
+      "id": "hancore.shibumi.power-state"
+    },
+    {
+      "id": "hancore.shibumi.update-center"
     }
   ],
   "version": 1
