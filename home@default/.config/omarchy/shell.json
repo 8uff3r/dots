@@ -2,7 +2,12 @@
   "bar": {
     "background": "opaque",
     "layout": {
-      "center": [],
+      "center": [
+        {
+          "id": "omarchy.clock",
+          "format": "ddd d MMM HH:mm"
+        }
+      ],
       "centerBegin": [
         {
           "id": "cliamp"
