@@ -3,7 +3,7 @@ local M = {
     ---- MY PROGRAMS ----
     ---------------------
     terminal = "foot",
-    fileManager = "folio",
+    fileManager = "maia",
     menu = "fuzzel",
     editor = "zeditor",
     ---------------------
