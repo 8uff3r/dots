@@ -4,8 +4,8 @@
     "layout": {
       "center": [
         {
-          "id": "omarchy.clock",
-          "format": "ddd d MMM HH:mm"
+          "format": "ddd d MMM HH:mm",
+          "id": "omarchy.clock"
         }
       ],
       "centerBegin": [
@@ -187,9 +187,7 @@
       "omacalc",
       "omawrite",
       "X",
-      "YouTube",
-      "org.kde.dolphin",
-      "folio"
+      "YouTube"
     ],
     "visibility": "first-app"
   },
