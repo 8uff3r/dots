@@ -205,6 +205,7 @@ local rules = {
     -- brave file picker
     { match = { class = "^(brave-browser)$", title = "^(Open File)$|^(Save File)$" }, float = true },
     { match = { class = "io.github.yappologistic.Maia.Picker"  }, float = true,center=true },
+    { match = { class = "prism", title="Download File"  }, float = true,center=true },
 
     -- winboat
     {
